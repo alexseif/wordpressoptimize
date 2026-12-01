@@ -250,3 +250,9 @@ if (!is_plugin_active('sandcastles-schema-faq/sandcastles-schema-faq.php') && fi
     activate_plugin('sandcastles-schema-faq/sandcastles-schema-faq.php');
     WP_CLI::line("Activated 'sandcastles-schema-faq' plugin");
 }
+
+// 9. Ensure Sandcastles Performance Pack plugin is active
+if (!is_plugin_active('sandcastles-performance-pack/sandcastles-performance-pack.php') && file_exists(WP_PLUGIN_DIR . '/sandcastles-performance-pack/sandcastles-performance-pack.php')) {
+    activate_plugin('sandcastles-performance-pack/sandcastles-performance-pack.php');
+    WP_CLI::line("Activated 'sandcastles-performance-pack' plugin");
+}
