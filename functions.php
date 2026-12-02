@@ -205,6 +205,10 @@ function wpopt_create_pages_on_activation()
 			'title' => 'Coaching Businesses Case Study',
 			'template' => 'page-case-study-coaching',
 		),
+		'case-studies/nancy-zein' => array(
+			'title' => 'Nancy Zein Sanctuary Platform & 98/100 Performance Case Study',
+			'template' => 'page-case-study-nancy-zein',
+		),
 	);
 
 	foreach ($pages as $slug => $page_data) {
@@ -274,6 +278,9 @@ function wpopt_seo_meta()
 	} elseif (is_page('coaching-businesses')) {
 		$description = 'How we achieved sub-second Core Web Vitals for an executive coaching & membership platform: -89% TTFB, zero CLS video embeds, and +41% consultation booking conversion.';
 		$keywords = 'coaching business website, coach business website speed, learndash speed optimization, membership site speed wordpress, wordpress video funnels speed';
+	} elseif (is_page('nancy-zein')) {
+		$description = 'Case study: Migrating Nancy Zein (nancyzein.com) from Wix to a self-hosted WordPress FSE sanctuary with 98/100 mobile PageSpeed, 130ms TTFB, upfront Stripe GBP booking, and £556+ Wix SaaS savings.';
+		$keywords = 'wix to wordpress migration case study, holistic healer wordpress website, fluentbooking pro stripe wordpress, nginx fastcgi cache wordpress, nancy zein case study';
 	} elseif (is_page('practitioners')) {
 		$description = 'Key Person of Influence digital platform architecture for life coaches, holistic healers, shamans, and transformational guides across the UK, EU, and GCC. Zero-cookie sanctuary, automated discovery booking, and high-ticket positioning.';
 		$keywords = 'coaching website architecture, holistic healer website, shaman website design, key person of influence practitioners, life coach website uk, holistic mentor website eu, coach website dubai gcc, calm wordpress design';
@@ -430,6 +437,8 @@ function wpopt_document_title($title)
 		return 'WooCommerce Speed Optimization: High-Concurrency Engineering | WordPress Optimize';
 	} elseif (is_page('coaching-businesses')) {
 		return 'Case Study: High-Traffic Coaching Platform Performance | WordPress Optimize';
+	} elseif (is_page('nancy-zein')) {
+		return 'Case Study: Nancy Zein Wix-to-WordPress Migration & 98/100 Performance | WordPress Optimize';
 	} elseif (is_page('practitioners')) {
 		return 'WordPress Architecture for Coaches & Practitioners: Key Person of Influence | WordPress Optimize';
 	}

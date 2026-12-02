@@ -51,6 +51,27 @@ if (!$coaching_page) {
     WP_CLI::line("Updated 'coaching-businesses' case study page template (ID: {$coaching_page->ID})");
 }
 
+// 2a. Ensure Nancy Zein Case Study page exists
+$nancy_page = get_page_by_path('case-studies/nancy-zein');
+if (!$nancy_page) {
+    $nancy_page_id = wp_insert_post(array(
+        'post_title'     => 'Nancy Zein Sanctuary Platform & 98/100 Performance Case Study',
+        'post_name'      => 'nancy-zein',
+        'post_status'    => 'publish',
+        'post_type'      => 'page',
+        'post_parent'    => $parent_id,
+        'comment_status' => 'closed',
+        'ping_status'    => 'closed',
+    ));
+    if ($nancy_page_id && !is_wp_error($nancy_page_id)) {
+        update_post_meta($nancy_page_id, '_wp_page_template', 'page-case-study-nancy-zein');
+        WP_CLI::line("Created 'nancy-zein' case study page (ID: {$nancy_page_id})");
+    }
+} else {
+    update_post_meta($nancy_page->ID, '_wp_page_template', 'page-case-study-nancy-zein');
+    WP_CLI::line("Updated 'nancy-zein' case study page template (ID: {$nancy_page->ID})");
+}
+
 // 2b. Ensure Managed Hosting page exists
 $hosting_page = get_page_by_path('managed-hosting');
 if (!$hosting_page) {
