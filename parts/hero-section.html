@@ -1,51 +1,59 @@
-<!-- wp:group {"align":"full","className":"fluent-hero-container","id":"main-content","layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull fluent-hero-container" id="main-content">
-	<!-- wp:group {"align":"wide","className":"fluent-hero-inner","layout":{"type":"constrained"}} -->
-	<div class="wp-block-group alignwide fluent-hero-inner">
-		<div class="fluent-hero-badge">
-			<img src="/wp-content/themes/wpopt/assets/img/hero_icon.webp" alt="WordPress Optimize" width="56" height="56" />
-		</div>
+<!-- wp:group {"align":"full","className":"wpo-hero","id":"main-content","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull wpo-hero" id="main-content" aria-label="WordPress Optimize Hero">
+	<div class="wpo-inner">
+		<div class="wpo-hero__grid">
+			<div class="wpo-hero__copy">
+				<span class="wpo-eyebrow wpo-eyebrow--dark">Engineered by Sandcastle Holdings</span>
 
-		<!-- wp:heading {"textAlign":"center","level":1,"className":"fluent-hero-title"} -->
-		<h1 class="wp-block-heading has-text-align-center fluent-hero-title">
-			What starts here, gets <strong>done</strong> here
-		</h1>
-		<!-- /wp:heading -->
+				<!-- wp:heading {"level":1,"className":"wpo-hero__title"} -->
+				<h1 class="wp-block-heading wpo-hero__title">Fix slow, fragile WordPress sites for good.</h1>
+				<!-- /wp:heading -->
 
-		<!-- wp:paragraph {"align":"center","className":"fluent-hero-subtitle"} -->
-		<p class="has-text-align-center fluent-hero-subtitle">
-			The pathway to 100/100 Core Web Vitals, zero-cookie GDPR compliance, and managed edge hosting in the AI era. Engineered for agencies, high-traffic WooCommerce stores, and enterprise WordPress platforms across the EU, Egypt, and the GCC.
-		</p>
-		<!-- /wp:paragraph -->
+				<p class="wpo-hero__lead">
+					Built and hardened by Alex Seif, a Software Architect with 20+ years in production systems. We strip plugin bloat, tune caching down to the database layer, and engineer fast, zero-cookie WordPress sites that stay reliable under real traffic.
+				</p>
 
-		<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center","flexWrap":"wrap"},"className":"fluent-hero-actions"} -->
-		<div class="wp-block-buttons fluent-hero-actions">
-			<!-- wp:button -->
-			<div class="wp-block-button"><a class="wp-block-button__link wp-element-button fluent-pill-btn fluent-pill-btn--primary" href="/diagnostic-intake/">Book Diagnostic — €140 (100% Credited) →</a></div>
-			<!-- /wp:button -->
-			<!-- wp:button -->
-			<div class="wp-block-button"><a class="wp-block-button__link wp-element-button fluent-pill-btn fluent-pill-btn--secondary" href="/sandcastles-performance-pack/">⚡ Free Stack Plugin</a></div>
-			<!-- /wp:button -->
-			<!-- wp:button -->
-			<div class="wp-block-button"><a class="wp-block-button__link wp-element-button fluent-pill-btn fluent-pill-btn--secondary" href="/managed-hosting/">Explore Managed Hosting</a></div>
-			<!-- /wp:button -->
-			<!-- wp:button -->
-			<div class="wp-block-button"><a class="wp-block-button__link wp-element-button fluent-pill-btn fluent-pill-btn--secondary" href="/custom-builds/">Custom Builds (€980+)</a></div>
-			<!-- /wp:button -->
-			<!-- wp:button -->
-			<div class="wp-block-button"><a class="wp-block-button__link wp-element-button fluent-pill-btn fluent-pill-btn--secondary" href="/practitioners/">For Coaches &amp; Practitioners →</a></div>
-			<!-- /wp:button -->
-		</div>
-		<!-- /wp:buttons -->
+				<div class="wpo-actions">
+					<a class="wpo-btn wpo-btn--dark" href="#intake-form">Request a Speed &amp; Architecture Audit</a>
+					<a class="wpo-btn wpo-btn--outline-dark" href="#stack">See the 6-Layer Stack</a>
+				</div>
 
-		<p class="fluent-hero-microcopy">
-			<span style="color:#10B981">🔒</span> 100% credited toward your build &bull; True Zero-Cookie Shield (No banner needed) &bull; Sub-200ms TTFB
-		</p>
+				<ul class="wpo-hero__facts">
+					<li>20+ years systems architecture</li>
+					<li>Zero-cookie GDPR setup</li>
+					<li>Open-source stack on GitHub</li>
+				</ul>
+			</div>
 
-		<div class="fluent-showcase-frame">
-			<img src="/wp-content/themes/wpopt/assets/img/hero_showcase.webp" alt="WordPress Optimize Client Showcase — Olivia Tawadros Coaching" width="1920" height="1027" loading="eager" />
+			<div class="wpo-hero__proof">
+				<div class="wpo-hero__proof-card">
+					<a class="wpo-hero__proof-media" href="/case-studies/nancy-zein/" aria-label="View Nancy Zein production WordPress case study">
+						<img src="/wp-content/themes/wpopt/assets/img/case-study-nancy-zein.webp" alt="Nancy Zein live WordPress FSE production website" width="1280" height="800" loading="eager" fetchpriority="high" />
+					</a>
+					<div class="wpo-hero__proof-meta">
+						<div class="wpo-hero__proof-top">
+							<span class="wpo-hero__proof-tag">Live Production Proof &bull; nancyzein.com</span>
+							<a class="wpo-hero__proof-link" href="/case-studies/nancy-zein/">Read Case Study &rarr;</a>
+						</div>
+						<p class="wpo-hero__proof-title">Wix-to-WordPress FSE migration with upfront Stripe GBP bookings and Nginx FastCGI caching.</p>
+						<div class="wpo-hero__metrics">
+							<div class="wpo-hero__metric">
+								<strong>98 / 100</strong>
+								<span>Mobile PageSpeed</span>
+							</div>
+							<div class="wpo-hero__metric">
+								<strong>130ms</strong>
+								<span>Server TTFB</span>
+							</div>
+							<div class="wpo-hero__metric">
+								<strong>0.004</strong>
+								<span>Layout Shift (CLS)</span>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
 		</div>
 	</div>
-	<!-- /wp:group -->
-</div>
+</section>
 <!-- /wp:group -->

@@ -1,8 +1,8 @@
 @import '../base/variables';
 
-// Contact Form 7 Styling
+// Contact Form 7 Styling (Rounded High-Contrast Bumble System)
 .wpcf7 {
-	max-width: 600px;
+	max-width: 640px;
 	margin: 0 auto;
 	padding: 0;
 	position: relative;
@@ -14,21 +14,21 @@
 		box-sizing: border-box;
 
 		p {
-			margin-bottom: $spacing-md;
+			margin-bottom: 1.1rem;
 		}
 
 		.wpcf7-form-control-wrap {
-			margin-bottom: $spacing-sm;
+			margin-top: 0.35rem;
 			display: block;
 			width: 100%;
 		}
 
 		label {
 			display: block;
-			margin-bottom: $spacing-xs;
-			font-weight: $font-weight-medium;
-			color: $color-foreground;
-			font-size: 0.9375rem;
+			font-family: $font-family-display;
+			font-weight: $font-weight-bold;
+			color: $color-primary;
+			font-size: 0.9rem;
 			width: 100%;
 		}
 
@@ -40,21 +40,22 @@
 		textarea {
 			width: 100%;
 			max-width: 100%;
-			padding: 0.75rem 1rem;
-			border: 1.5px solid var(--wp--preset--color--border-subtle, #E2E8F0);
+			padding: 0.85rem 1.1rem;
+			border: 1.5px solid $color-border-strong;
 			border-radius: $radius-md;
 			font-family: $font-family-sans;
 			font-size: 1rem;
 			line-height: 1.5;
-			color: $color-foreground;
-			background-color: #FFFFFF;
-			transition: all $transition-base;
+			color: $color-primary;
+			background-color: $color-background-alt;
+			transition: border-color $transition-base, box-shadow $transition-base, background-color $transition-base;
 			box-sizing: border-box;
 
 			&:focus {
 				outline: none;
-				border-color: var(--wp--preset--color--accent, #2563EB);
-				box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+				background-color: #FFFFFF;
+				border-color: $color-primary;
+				box-shadow: 0 0 0 3px rgba(255, 198, 41, 0.55);
 			}
 
 			&::placeholder {
@@ -68,32 +69,34 @@
 		}
 
 		textarea {
-			min-height: 100px;
+			min-height: 110px;
 			resize: vertical;
 		}
 
 		input[type="submit"] {
 			width: 100%;
-			background: var(--wp--preset--color--primary, #090D16);
-			color: #ffffff;
-			padding: 0.875rem 1.5rem;
-			border: none;
-			border-radius: $radius-md;
-			font-weight: $font-weight-semibold;
-			font-size: 1.05rem;
+			background: $color-primary;
+			color: #FFFFFF;
+			padding: 1rem 1.75rem;
+			border: 2px solid $color-primary;
+			border-radius: $radius-pill;
+			font-family: $font-family-display;
+			font-weight: $font-weight-extrabold;
+			font-size: 1.02rem;
 			cursor: pointer;
 			transition: all $transition-base;
-			box-shadow: $shadow-md;
-			margin-top: $spacing-sm;
+			box-shadow: 0 8px 20px rgba(17, 17, 17, 0.16);
+			margin-top: 0.5rem;
 
 			&:hover {
-				background: var(--wp--preset--color--accent, #2563EB);
-				transform: translateY(-1px);
-				box-shadow: $shadow-lg;
+				background: $color-yellow;
+				color: $color-primary;
+				transform: translateY(-2px);
+				box-shadow: 0 12px 26px rgba(17, 17, 17, 0.18);
 			}
 
 			&:focus {
-				outline: 2px solid var(--wp--preset--color--accent, #2563EB);
+				outline: 3px solid $color-primary;
 				outline-offset: 2px;
 			}
 
@@ -105,50 +108,37 @@
 		.wpcf7-not-valid-tip {
 			color: $color-error;
 			font-size: 0.85rem;
-			margin-top: 0.25rem;
+			font-weight: $font-weight-semibold;
+			margin-top: 0.3rem;
 			display: block;
 		}
 
-		.wpcf7-validation-errors,
-		.wpcf7-mail-sent-ok {
-			padding: 1rem;
+		.wpcf7-response-output {
+			padding: 1rem 1.25rem;
 			border-radius: $radius-md;
-			margin-top: 1rem;
-			font-size: 0.9rem;
-		}
-
-		.wpcf7-validation-errors {
-			background-color: #FEF2F2;
-			border: 1px solid #FECACA;
-			color: $color-error;
-		}
-
-		.wpcf7-mail-sent-ok {
-			background-color: #F0FDF4;
-			border: 1px solid #BBF7D0;
-			color: $color-success;
+			margin: 1.25rem 0 0 0;
+			font-size: 0.92rem;
+			font-weight: $font-weight-semibold;
 		}
 	}
 }
 
-// Form Card Enhancement
 .intake-form-container {
 	background: #FFFFFF;
-	padding: 2.5rem 2rem;
-	border-radius: $radius-xl;
+	padding: 2.25rem;
+	border-radius: $radius-2xl;
 	position: relative;
-	box-shadow: $shadow-md;
-	border: 1px solid var(--wp--preset--color--border-subtle, #E2E8F0);
+	box-shadow: $shadow-lg;
+	border: 2px solid $color-primary;
 	box-sizing: border-box;
 	width: 100%;
 
 	@media (max-width: $breakpoint-md) {
-		padding: 1.25rem 1rem !important;
-		border-radius: $radius-lg !important;
+		padding: 1.5rem 1.25rem !important;
+		border-radius: $radius-xl !important;
 	}
 }
 
-// Intake Page
 .intake-page {
 	background: $color-background;
 	position: relative;

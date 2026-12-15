@@ -4,30 +4,29 @@
 	<div class="wp-block-group alignwide">
 		<!-- wp:group {"style":{"spacing":{"blockGap":"2rem"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
 		<div class="wp-block-group">
-			<!-- wp:group {"style":{"spacing":{"blockGap":"0.75rem"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
-			<div class="wp-block-group">
-				<!-- wp:site-logo {"width":40,"shouldRenameId":false} /-->
-				<!-- wp:site-title {"level":0} /-->
-			</div>
-			<!-- /wp:group -->
+			<a class="wpo-brand-link" href="/" rel="home">
+				<img src="/wp-content/themes/wpopt/assets/img/logo-transparent.png" alt="WordPress Optimize Logo" width="38" height="38" />
+				<span>WordPress Optimize</span>
+			</a>
 
-			<!-- wp:navigation {"ref":4,"layout":{"type":"flex","setCascadingProperties":true}} /-->
+			<!-- wp:navigation {"layout":{"type":"flex","setCascadingProperties":true}} -->
+				<!-- wp:navigation-link {"label":"Home","url":"/"} /-->
+				<!-- wp:navigation-link {"label":"Services","url":"/services/"} /-->
+				<!-- wp:navigation-link {"label":"Practitioners","url":"/practitioners/"} /-->
+				<!-- wp:navigation-link {"label":"Case Studies","url":"/case-studies/"} /-->
+				<!-- wp:navigation-link {"label":"Pricing","url":"/pricing/"} /-->
+				<!-- wp:navigation-link {"label":"Contact","url":"/contact/"} /-->
+			<!-- /wp:navigation -->
 		</div>
 		<!-- /wp:group -->
 
-		<!-- wp:group {"style":{"spacing":{"blockGap":"0.75rem"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
-		<div class="wp-block-group">
-			<!-- wp:search {"label":"Search","showLabel":false,"buttonUseIcon":true,"buttonPosition":"button-inside"} /-->
-
-			<!-- wp:buttons -->
-			<div class="wp-block-buttons">
-				<!-- wp:button -->
-				<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/diagnostic-intake/">Book Diagnostic (€140)</a></div>
-				<!-- /wp:button -->
-			</div>
-			<!-- /wp:buttons -->
+		<!-- wp:buttons -->
+		<div class="wp-block-buttons">
+			<!-- wp:button -->
+			<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/#intake-form">Request Speed Audit</a></div>
+			<!-- /wp:button -->
 		</div>
-		<!-- /wp:group -->
+		<!-- /wp:buttons -->
 	</div>
 	<!-- /wp:group -->
 </div>

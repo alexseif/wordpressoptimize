@@ -1,61 +1,58 @@
-<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"8rem","bottom":"8rem"}}},"backgroundColor":"background","layout":{"type":"constrained"},"className":"about-section"} -->
-<div class="wp-block-group alignfull has-background-background-color has-background about-section" style="padding-top:8rem;padding-bottom:8rem">
-	<!-- wp:columns {"align":"wide"} -->
-	<div class="wp-block-columns alignwide">
-		<!-- wp:column {"width":"50%"} -->
-		<div class="wp-block-column" style="flex-basis:50%">
-			<!-- wp:heading {"level":2,"style":{"spacing":{"margin":{"bottom":"2rem"}}}} -->
-			<h2 class="wp-block-heading" style="margin-bottom:2rem">About WordPress Optimize</h2>
-			<!-- /wp:heading -->
-			
-			<!-- wp:paragraph {"style":{"typography":{"fontSize":"1.125rem","lineHeight":"1.8"}}} -->
-			<p style="font-size:1.125rem;line-height:1.8">I'm Alex Seif, a software engineer with 20+ years of experience building and maintaining WordPress websites. I focus on reliability, not just launches.</p>
-			<!-- /wp:paragraph -->
-			
-			<!-- wp:paragraph {"style":{"typography":{"fontSize":"1.125rem","lineHeight":"1.8"}}} -->
-			<p style="font-size:1.125rem;line-height:1.8">My clients stay with me for years because I solve problems before they become emergencies. I monitor, maintain, and improve — consistently.</p>
-			<!-- /wp:paragraph -->
-			
-			<!-- wp:buttons {"style":{"spacing":{"margin":{"top":"2rem"}}}} -->
-			<div class="wp-block-buttons" style="margin-top:2rem">
-				<!-- wp:button -->
-				<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/about">Learn More</a></div>
-				<!-- /wp:button -->
-			</div>
-			<!-- /wp:buttons -->
-		</div>
-		<!-- /wp:column -->
-		
-		<!-- wp:column {"width":"50%"} -->
-		<div class="wp-block-column" style="flex-basis:50%">
-			<!-- wp:group {"style":{"spacing":{"padding":{"top":"2rem","right":"2rem","bottom":"2rem","left":"2rem"}}},"backgroundColor":"background-alt","layout":{"type":"constrained"},"className":"about-stats"} -->
-			<div class="wp-block-group has-background-alt-background-color has-background about-stats" style="padding-top:2rem;padding-right:2rem;padding-bottom:2rem;padding-left:2rem">
-				<!-- wp:heading {"level":3,"style":{"spacing":{"margin":{"bottom":"1rem"}}}} -->
-				<h3 class="wp-block-heading" style="margin-bottom:1rem">20+ Years</h3>
-				<!-- /wp:heading -->
-				<!-- wp:paragraph {"style":{"color":{"text":"var:preset|color|foreground-light"}}} -->
-				<p class="has-foreground-light-color has-text-color">Technical experience</p>
-				<!-- /wp:paragraph -->
-				
-				<!-- wp:heading {"level":3,"style":{"spacing":{"margin":{"top":"2rem","bottom":"1rem"}}}} -->
-				<h3 class="wp-block-heading" style="margin-top:2rem;margin-bottom:1rem">40+ Websites</h3>
-				<!-- /wp:heading -->
-				<!-- wp:paragraph {"style":{"color":{"text":"var:preset|color|foreground-light"}}} -->
-				<p class="has-foreground-light-color has-text-color">Delivered and maintained</p>
-				<!-- /wp:paragraph -->
-				
-				<!-- wp:heading {"level":3,"style":{"spacing":{"margin":{"top":"2rem","bottom":"1rem"}}}} -->
-				<h3 class="wp-block-heading" style="margin-top:2rem;margin-bottom:1rem">Egypt + GCC</h3>
-				<!-- /wp:heading -->
-				<!-- wp:paragraph {"style":{"color":{"text":"var:preset|color|foreground-light"}}} -->
-				<p class="has-foreground-light-color has-text-color">Market focus</p>
-				<!-- /wp:paragraph -->
-			</div>
-			<!-- /wp:group -->
-		</div>
-		<!-- /wp:column -->
-	</div>
-	<!-- /wp:columns -->
-</div>
-<!-- /wp:group -->
+<!-- wp:group {"align":"full","className":"wpo-section wpo-section--dark wpo-philosophy","id":"about","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull wpo-section wpo-section--dark wpo-philosophy" id="about" aria-label="Engineering Proof and Philosophy">
+	<div class="wpo-inner">
+		<div class="wpo-philosophy__grid">
+			<div class="wpo-philosophy__manifesto">
+				<span class="wpo-eyebrow wpo-eyebrow--yellow">Engineering Philosophy</span>
 
+				<!-- wp:heading {"level":2} -->
+				<h2 class="wp-block-heading">Senior architecture. Open code. Zero hype.</h2>
+				<!-- /wp:heading -->
+
+				<p>
+					WordPress Optimize is run directly by Alex Seif under Sandcastle Holdings. There are no account managers translating your technical issues into support tickets, and no mystery optimization scripts hiding behind inflated claims.
+				</p>
+				<p>
+					You work directly with the systems engineer profiling your database queries, configuring Nginx and Redis, and writing clean native WordPress Full Site Editing code. Our core performance and FAQ schema plugins are published openly on GitHub so you can audit how we build before we ever touch your server.
+				</p>
+
+				<div class="wpo-philosophy__signature">
+					<strong>Alex Seif</strong>
+					<span>Software Architect &amp; Founder, Sandcastle Holdings (EU &bull; Egypt &bull; GCC)</span>
+				</div>
+
+				<div class="wpo-actions">
+					<a class="wpo-btn wpo-btn--yellow" href="https://github.com/sandcastle-holdings" target="_blank" rel="noopener noreferrer">Inspect Open Source on GitHub &nearr;</a>
+					<a class="wpo-btn wpo-btn--outline-light" href="/about/">About WordPress Optimize</a>
+				</div>
+			</div>
+
+			<div class="wpo-philosophy__steps">
+				<article class="wpo-philosophy__step">
+					<span class="wpo-step-num">STEP 01</span>
+					<h3>Empirical Baseline</h3>
+					<p>We measure live TTFB, Core Web Vitals, slow SQL queries, autoloaded options, and GDPR cookie leaks before writing a single line of code.</p>
+				</article>
+
+				<article class="wpo-philosophy__step">
+					<span class="wpo-step-num">STEP 02</span>
+					<h3>Isolated Staging Work</h3>
+					<p>Plugin pruning, Redis object caching, database indexing, and FSE theme refactoring happen on a clean staging copy with zero disruption to live visitors.</p>
+				</article>
+
+				<article class="wpo-philosophy__step">
+					<span class="wpo-step-num">STEP 03</span>
+					<h3>Zero-Downtime Cutover</h3>
+					<p>Changes ship during low-traffic windows with verified off-site backups, clean 301 redirect preservation, and immediate rollback readiness.</p>
+				</article>
+
+				<article class="wpo-philosophy__step">
+					<span class="wpo-step-num">STEP 04</span>
+					<h3>Full Ownership</h3>
+					<p>You keep 100% ownership of your domain, database, and repository. Continue independently or retain ongoing managed care and updates.</p>
+				</article>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- /wp:group -->

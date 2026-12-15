@@ -5,8 +5,8 @@
         "appearanceTools": true,
         "useRootPaddingAwareAlignments": true,
         "layout": {
-            "contentSize": "1520px",
-            "wideSize": "1520px"
+            "contentSize": "1320px",
+            "wideSize": "1320px"
         },
         "color": {
             "custom": true,
@@ -17,43 +17,33 @@
             "palette": [
                 {
                     "slug": "primary",
-                    "color": "#1A1A1A",
-                    "name": "Edge Charcoal"
+                    "color": "#111111",
+                    "name": "Deep Charcoal"
+                },
+                {
+                    "slug": "charcoal-surface",
+                    "color": "#1C1C1C",
+                    "name": "Charcoal Surface"
                 },
                 {
                     "slug": "accent",
-                    "color": "#1A59C8",
-                    "name": "Edge Precision Blue"
+                    "color": "#FFC629",
+                    "name": "Signature Yellow"
                 },
                 {
                     "slug": "accent-hover",
-                    "color": "#14459B",
-                    "name": "Edge Hover Blue"
+                    "color": "#F5B700",
+                    "name": "Deep Gold"
                 },
                 {
-                    "slug": "edge-brightblue",
-                    "color": "#008DFF",
-                    "name": "Edge Bright Blue"
-                },
-                {
-                    "slug": "edge-cyan",
-                    "color": "#82DDFD",
-                    "name": "Edge Soft Cyan"
-                },
-                {
-                    "slug": "edge-purple",
-                    "color": "#6A0DD4",
-                    "name": "Copilot AI Purple"
+                    "slug": "yellow-soft",
+                    "color": "#FFF6D6",
+                    "name": "Warm Honey Tint"
                 },
                 {
                     "slug": "speed-emerald",
-                    "color": "#0AD88F",
-                    "name": "Edge Speed Green"
-                },
-                {
-                    "slug": "edge-yellow",
-                    "color": "#FEC846",
-                    "name": "Edge Yellow"
+                    "color": "#0D7A52",
+                    "name": "Verified Forest Green"
                 },
                 {
                     "slug": "background",
@@ -62,50 +52,40 @@
                 },
                 {
                     "slug": "background-alt",
-                    "color": "#F2F2F2",
-                    "name": "Edge Light Gray"
+                    "color": "#FFFDF7",
+                    "name": "Warm Cream"
                 },
                 {
                     "slug": "card-surface",
-                    "color": "#FFFFFF",
-                    "name": "Card Surface"
+                    "color": "#FAF6EC",
+                    "name": "Warm Sand Surface"
                 },
                 {
                     "slug": "border-subtle",
-                    "color": "#E5E7EB",
-                    "name": "Border Subtle"
+                    "color": "#E8E2D5",
+                    "name": "Warm Subtle Border"
                 },
                 {
                     "slug": "foreground",
-                    "color": "#1A1A1A",
-                    "name": "Foreground Text"
+                    "color": "#111111",
+                    "name": "Foreground Ink"
                 },
                 {
                     "slug": "foreground-light",
-                    "color": "#5A5A5A",
-                    "name": "Neutral Body Text"
+                    "color": "#4B4B4B",
+                    "name": "Muted Charcoal Text"
                 }
             ],
             "gradients": [
                 {
-                    "slug": "edge-hero-gradient",
-                    "gradient": "linear-gradient(180deg, #D9F0F3 0%, #C4ECF8 20%, #FCFCFC 60%, #FFFFFF 100%)",
-                    "name": "Edge Hero Gradient"
+                    "slug": "brand-yellow-glow",
+                    "gradient": "linear-gradient(135deg, #FFC629 0%, #FFCB37 100%)",
+                    "name": "Signature Yellow"
                 },
                 {
-                    "slug": "edge-ai-gradient",
-                    "gradient": "linear-gradient(90deg, #BA99FF 0%, #ABD8FF 50%, #8BFAEB 100%)",
-                    "name": "Copilot AI Gradient"
-                },
-                {
-                    "slug": "edge-vibrant-gradient",
-                    "gradient": "linear-gradient(90deg, #7209D4 0%, #2832D4 33%, #00A5B2 100%)",
-                    "name": "Edge Vibrant Gradient"
-                },
-                {
-                    "slug": "edge-section-grad",
-                    "gradient": "linear-gradient(103deg, #F5F6FF 10%, #DFF4FB 100%)",
-                    "name": "Edge Soft Section Gradient"
+                    "slug": "warm-cream-fade",
+                    "gradient": "linear-gradient(180deg, #FFFDF7 0%, #FFFFFF 100%)",
+                    "name": "Warm Cream Fade"
                 }
             ]
         },
@@ -113,14 +93,14 @@
             "customFontSize": true,
             "fontFamilies": [
                 {
-                    "fontFamily": "'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+                    "fontFamily": "-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', system-ui, Roboto, 'Helvetica Neue', Arial, sans-serif",
                     "slug": "display",
-                    "name": "Plus Jakarta Sans"
+                    "name": "System Display Sans"
                 },
                 {
-                    "fontFamily": "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+                    "fontFamily": "-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, Roboto, 'Helvetica Neue', Arial, sans-serif",
                     "slug": "sans",
-                    "name": "Inter"
+                    "name": "System Body Sans"
                 }
             ],
             "fontSizes": [
@@ -136,12 +116,12 @@
                 },
                 {
                     "slug": "medium",
-                    "size": "1rem",
+                    "size": "1.0625rem",
                     "name": "Medium"
                 },
                 {
                     "slug": "title-sm",
-                    "size": "1.1rem",
+                    "size": "1.125rem",
                     "name": "Title Small"
                 },
                 {
@@ -161,7 +141,7 @@
                 },
                 {
                     "slug": "3x-large",
-                    "size": "clamp(2.5rem, 5vw, 3.75rem)",
+                    "size": "clamp(2.5rem, 5vw, 4.25rem)",
                     "name": "3X Large"
                 }
             ]
@@ -194,43 +174,23 @@
                 },
                 {
                     "slug": "xl",
-                    "size": "2.5rem",
-                    "name": "Extra Large (40px)"
+                    "size": "3rem",
+                    "name": "Extra Large (48px)"
                 },
                 {
                     "slug": "xxl",
-                    "size": "4rem",
-                    "name": "2X Large (64px)"
+                    "size": "5rem",
+                    "name": "2X Large (80px)"
                 },
                 {
                     "slug": "gutter",
                     "size": "min(5vw, 40px)",
-                    "name": "Edge Gutter (min 5vw, 40px)"
+                    "name": "Fluid Gutter"
                 },
                 {
                     "slug": "section",
-                    "size": "clamp(3.5rem, 6vw, 6rem)",
+                    "size": "clamp(4rem, 7vw, 6.5rem)",
                     "name": "Section Fluid"
-                },
-                {
-                    "slug": "small",
-                    "size": "1rem",
-                    "name": "Small"
-                },
-                {
-                    "slug": "medium",
-                    "size": "2rem",
-                    "name": "Medium"
-                },
-                {
-                    "slug": "large",
-                    "size": "4rem",
-                    "name": "Large"
-                },
-                {
-                    "slug": "section-legacy",
-                    "size": "6rem",
-                    "name": "Section Legacy"
                 }
             ]
         }
@@ -252,12 +212,12 @@
         "typography": {
             "fontFamily": "var(--wp--preset--font-family--sans)",
             "fontSize": "var(--wp--preset--font-size--medium)",
-            "lineHeight": "1.6"
+            "lineHeight": "1.65"
         },
         "elements": {
             "link": {
                 "color": {
-                    "text": "var(--wp--preset--color--accent)"
+                    "text": "var(--wp--preset--color--primary)"
                 }
             },
             "button": {
@@ -266,19 +226,19 @@
                 },
                 "color": {
                     "background": "var(--wp--preset--color--primary)",
-                    "text": "#ffffff"
+                    "text": "#FFFFFF"
                 },
                 "spacing": {
                     "padding": {
-                        "top": "0.875rem",
-                        "bottom": "0.875rem",
-                        "left": "1.75rem",
-                        "right": "1.75rem"
+                        "top": "0.95rem",
+                        "bottom": "0.95rem",
+                        "left": "2rem",
+                        "right": "2rem"
                     }
                 },
                 "typography": {
                     "fontFamily": "var(--wp--preset--font-family--display)",
-                    "fontWeight": "600"
+                    "fontWeight": "700"
                 }
             }
         },
@@ -286,22 +246,22 @@
             "core/heading": {
                 "typography": {
                     "fontFamily": "var(--wp--preset--font-family--display)",
-                    "fontWeight": "700",
-                    "letterSpacing": "-0.02em"
+                    "fontWeight": "800",
+                    "letterSpacing": "-0.03em"
                 }
             },
             "core/site-title": {
                 "typography": {
                     "fontFamily": "var(--wp--preset--font-family--display)",
-                    "fontSize": "1.1rem",
-                    "fontWeight": "600",
-                    "letterSpacing": "-0.01em"
+                    "fontSize": "1.125rem",
+                    "fontWeight": "800",
+                    "letterSpacing": "-0.02em"
                 }
             },
             "core/navigation": {
                 "typography": {
-                    "fontSize": "clamp(14px, 1.053vw, 16px)",
-                    "fontWeight": "400"
+                    "fontSize": "0.95rem",
+                    "fontWeight": "600"
                 },
                 "color": {
                     "text": "var(--wp--preset--color--primary)"
@@ -312,30 +272,20 @@
                     "radius": "9999px"
                 },
                 "color": {
-                    "background": "var(--wp--preset--color--accent)",
-                    "text": "#ffffff"
+                    "background": "var(--wp--preset--color--primary)",
+                    "text": "#FFFFFF"
                 },
                 "typography": {
-                    "fontSize": "0.85rem",
-                    "fontWeight": "600"
+                    "fontSize": "0.95rem",
+                    "fontWeight": "700"
                 },
                 "spacing": {
                     "padding": {
-                        "top": "0.35rem",
-                        "bottom": "0.35rem",
-                        "left": "1rem",
-                        "right": "1rem"
+                        "top": "0.85rem",
+                        "bottom": "0.85rem",
+                        "left": "1.75rem",
+                        "right": "1.75rem"
                     }
-                }
-            },
-            "core/search": {
-                "border": {
-                    "radius": "9999px",
-                    "color": "rgba(0, 0, 0, 0.12)",
-                    "width": "1px"
-                },
-                "typography": {
-                    "fontSize": "0.85rem"
                 }
             }
         }
@@ -377,6 +327,11 @@
             "postTypes": ["page"]
         },
         {
+            "name": "page-case-study-nancy-zein",
+            "title": "Nancy Zein Case Study Page",
+            "postTypes": ["page"]
+        },
+        {
             "name": "page-diagnostic-intake",
             "title": "Diagnostic Kickoff & Intake Page",
             "postTypes": ["page"]
@@ -389,6 +344,11 @@
         {
             "name": "page-practitioners",
             "title": "Practitioners & Coaches Platform Page",
+            "postTypes": ["page"]
+        },
+        {
+            "name": "page-sandcastles-performance-pack",
+            "title": "Sandcastles Performance Pack Page",
             "postTypes": ["page"]
         }
     ],

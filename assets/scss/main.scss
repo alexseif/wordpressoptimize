@@ -1,4 +1,4 @@
-// Main SCSS File - Reorganized Structure
+// Main SCSS File - WordPress Optimize
 @import 'base/variables';
 @import 'base/animations';
 @import 'base/reset';
@@ -8,6 +8,7 @@
 @import 'components/pricing';
 @import 'components/case-studies';
 @import 'components/forms';
+@import 'components/bumble';
 @import 'components/fluent';
 @import 'layout/header';
 @import 'layout/responsive';

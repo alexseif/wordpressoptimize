@@ -1,76 +1,52 @@
-<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"5rem","bottom":"5rem"}}},"backgroundColor":"background-alt","layout":{"type":"constrained"},"className":"why-section","id":"why"} -->
-<div class="wp-block-group alignfull has-background-alt-background-color has-background why-section" id="why" style="padding-top:5rem;padding-bottom:5rem">
-	<!-- wp:group {"layout":{"type":"constrained","contentSize":"1520px"}} -->
-	<div class="wp-block-group">
-		<!-- wp:paragraph {"align":"center"} -->
-		<p class="has-text-align-center" style="color:#0078D4;font-size:0.85rem;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;margin-bottom:0.75rem">CORE ARCHITECTURAL PILLARS</p>
-		<!-- /wp:paragraph -->
+<!-- wp:group {"align":"full","className":"wpo-section wpo-section--white wpo-diagnosis","id":"why","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull wpo-section wpo-section--white wpo-diagnosis" id="why" aria-label="Why Most WordPress Sites Crawl">
+	<div class="wpo-inner">
+		<div class="wpo-diagnosis__grid">
+			<div class="wpo-diagnosis__intro">
+				<span class="wpo-eyebrow wpo-eyebrow--soft">The Root Cause</span>
 
-		<!-- wp:heading {"textAlign":"center","level":2,"style":{"spacing":{"margin":{"bottom":"1.25rem"}},"typography":{"letterSpacing":"-0.02em"}}} -->
-		<h2 class="wp-block-heading has-text-align-center" style="margin-bottom:1.25rem;letter-spacing:-0.02em;font-size:clamp(2rem, 3.5vw, 2.75rem)">Built on the Foundation that Puts Speed &amp; Compliance First</h2>
-		<!-- /wp:heading -->
+				<!-- wp:heading {"level":2} -->
+				<h2 class="wp-block-heading">Why most WordPress sites crawl.</h2>
+				<!-- /wp:heading -->
 
-		<!-- wp:paragraph {"align":"center","style":{"spacing":{"margin":{"bottom":"3rem"}}},"textColor":"foreground-light"} -->
-		<p class="has-text-align-center has-foreground-light-color has-text-color" style="font-size:1.15rem;line-height:1.7;margin-bottom:3rem;max-width:820px;margin-left:auto;margin-right:auto">Google penalizes sluggish TTFB, European law mandates strict GDPR compliance, and AI agents are rewriting search. We engineer WordPress to lead in all three.</p>
-		<!-- /wp:paragraph -->
+				<p>
+					WordPress itself is not slow. Sites grind to a halt when layers of visual page builders, overlapping plugins, overcrowded shared hosting, and uncached database queries accumulate over time.
+				</p>
+				<p>
+					Slapping another all-in-one optimization plugin on top of a fragile setup rarely solves the root bottleneck. Real speed comes from stripping what does not belong and engineering every layer cleanly.
+				</p>
 
-		<!-- Fluent Bento Grid -->
-		<div class="fluent-bento-grid">
-			<!-- Bento 1: GDPR Zero-Cookie Shield (Span 8) -->
-			<div class="fluent-bento-card fluent-bento-card--span-8">
-				<div>
-					<span class="fluent-card-tag" style="background:rgba(16,185,129,0.12);color:#059669">🔒 TRUE ZERO-COOKIE SHIELD</span>
-					<h3 class="fluent-card-title">100% GDPR Aligned by Design. Zero Annoying Cookie Banners.</h3>
-					<p class="fluent-card-desc">Eliminate intrusive consent popups that degrade mobile UX and cause visitors to bounce. We strip external third-party font requests and advertising trackers. Your visitors get instant page loads and full legal compliance under EU GDPR and EAA 2025.</p>
-				</div>
-				<div class="fluent-card-visual">
-					<img src="/wp-content/themes/wpopt/assets/img/bento_1.webp" alt="Zero-Cookie GDPR Architecture" loading="lazy" />
+				<div class="wpo-actions" style="margin-top:1.75rem">
+					<a class="wpo-btn wpo-btn--dark" href="#stack">Inspect Our 6-Layer Stack</a>
 				</div>
 			</div>
 
-			<!-- Bento 2: AI-Era Readiness (Span 4) -->
-			<div class="fluent-bento-card fluent-bento-card--span-4">
-				<div>
-					<span class="fluent-card-tag" style="background:rgba(109,40,217,0.1);color:#6D28D9">🤖 AI AGENT READINESS</span>
-					<h3 class="fluent-card-title">Generative Search &amp; GEO Optimization</h3>
-					<p class="fluent-card-desc">Perplexity, SearchGPT, and Claude require structured machine-readable endpoints. We deploy root <code>/llms.txt</code> and rich JSON-LD so AI agents recommend your brand.</p>
-				</div>
-				<div class="fluent-card-visual">
-					<img src="/wp-content/themes/wpopt/assets/img/copilot_showcase.webp" alt="AI Agent Readiness" loading="lazy" />
-				</div>
-			</div>
+			<div class="wpo-diagnosis__cards">
+				<article class="wpo-diagnosis__card">
+					<span class="wpo-diagnosis__num">01</span>
+					<h3>Bloated Plugins &amp; Page Builders</h3>
+					<p>Visual builders inject megabytes of unused CSS, JavaScript, and DOM wrappers on every visit, choking mobile CPUs and dragging down Core Web Vitals.</p>
+				</article>
 
-			<!-- Bento 3: Edge Hosting & CWV (Span 4) -->
-			<div class="fluent-bento-card fluent-bento-card--span-4">
-				<div>
-					<span class="fluent-card-tag">⚡ SUB-200MS TTFB</span>
-					<h3 class="fluent-card-title">Managed Edge Infrastructure</h3>
-					<p class="fluent-card-desc">Dedicated NVMe server environments, Redis Object Cache, isolated PHP-FPM pools, and automated off-site backups engineered for zero maintenance overhead.</p>
-				</div>
-				<div class="fluent-card-visual">
-					<img src="/wp-content/themes/wpopt/assets/img/perf_showcase.webp" alt="Sub-200ms TTFB Telemetry" loading="lazy" />
-				</div>
-			</div>
+				<article class="wpo-diagnosis__card">
+					<span class="wpo-diagnosis__num">02</span>
+					<h3>Weak, Overcrowded Hosting</h3>
+					<p>Cheap shared plans starve PHP workers and skip server-level page caching, stalling Time to First Byte before a browser can even begin painting your page.</p>
+				</article>
 
-			<!-- Bento 4: WooCommerce Concurrency (Span 8) -->
-			<div class="fluent-bento-card fluent-bento-card--span-8">
-				<div>
-					<span class="fluent-card-tag" style="background:rgba(245,158,11,0.12);color:#D97706">🛒 HIGH-CONCURRENCY WOOCOMMERCE</span>
-					<h3 class="fluent-card-title">Non-Blocking Checkout &amp; Zero Cart Fragment Lag</h3>
-					<p class="fluent-card-desc">Stop checkout abandonment during sales spikes (BFCM / Ramadan). We decouple AJAX cart fragments, tune MySQL transactional tables, and implement Redis caching capable of handling thousands of simultaneous checkouts without server lockup.</p>
-				</div>
-				<div class="fluent-card-visual">
-					<img src="/wp-content/themes/wpopt/assets/img/bento_2.webp" alt="High-Concurrency WooCommerce Overhaul" loading="lazy" />
-				</div>
-			</div>
-		</div>
+				<article class="wpo-diagnosis__card">
+					<span class="wpo-diagnosis__num">03</span>
+					<h3>Uncached Database Queries</h3>
+					<p>Bloated autoloaded options, orphaned transients, and unindexed MySQL tables trigger dozens of redundant queries per request and lock up WooCommerce checkouts.</p>
+				</article>
 
-		<!-- Founder Statement Card -->
-		<div style="background:#ffffff;border:1px solid rgba(0,0,0,0.08);border-left:4px solid #0078D4;border-radius:16px;padding:2rem 2.5rem;box-shadow:0 4px 16px rgba(0,0,0,0.02)">
-			<p style="color:#111827;font-size:1.05rem;line-height:1.75;margin:0 0 0.75rem 0"><em>"Hi, I'm Alex — a systems architect who has spent 20 years engineering and maintaining production platforms across the EU, Egypt, and the GCC. I don't install a generic caching plugin and disappear. I build robust, accessible, high-speed architectures and stay for the long term to ensure your business scales safely."</em></p>
-			<p style="color:#6B7280;font-size:0.875rem;font-weight:600;margin:0">Alex Seif, Principal Systems Engineer &amp; Founder</p>
+				<article class="wpo-diagnosis__card">
+					<span class="wpo-diagnosis__num">04</span>
+					<h3>Security &amp; Compliance Leaks</h3>
+					<p>Exposed XML-RPC endpoints, comment spam tables, and external third-party font or tracker calls burn server capacity and create unnecessary EU GDPR exposure.</p>
+				</article>
+			</div>
 		</div>
 	</div>
-	<!-- /wp:group -->
-</div>
+</section>
 <!-- /wp:group -->
