@@ -1,0 +1,83 @@
+# WordPress Optimize
+
+> Fast WordPress sites that turn visitors into booked clients. Senior WordPress performance engineering, native Full Site Editing (FSE) block themes, and managed edge care by Alex Seif (Sandcastle Holdings LLC).
+
+- Canonical URL: https://wordpressoptimize.com/
+- Founder & Principal Systems Engineer: Alex Seif (20+ years production systems experience since 2004)
+- Organization: Sandcastle Holdings LLC
+- Regions Served: European Union (EU), United Kingdom (UK), Egypt (EG), and Gulf Cooperation Council (GCC)
+
+## Core Promise
+
+WordPress Optimize engineers zero-bloat WordPress and WooCommerce platforms built to convert visitors into booked clients:
+
+- **Native WordPress FSE**: Built with clean block themes and `theme.json` without heavy visual page builders.
+- **Core Web Vitals Engineering**: Server-level page caching, Redis Object Cache, database tuning, and sub-second TTFB.
+- **True Zero-Cookie Shield (GDPR Compliant)**: 0ms local system font stack, zero external Gravatars, zero third-party tracking cookies, and no intrusive cookie banners required.
+- **WCAG 2.2 Level AA Accessibility**: Semantic HTML landmarks, keyboard navigation, skip links, and European Accessibility Act (EAA) readiness.
+- **AI Search & GEO Readiness**: Clean semantic markup, structured JSON-LD schema, and machine-readable `/llms.txt`.
+
+## 6-Layer Performance & Security Stack
+
+Auditable, open-source stack backed by Sandcastle Holdings plugins on GitHub (`sandcastles-performance-pack` and `sandcastles-schema-faq`, GPLv2+, zero telemetry):
+
+1. **Page Caching (Cache Enabler)**: Serves pre-rendered static HTML with WebP support from disk, bypassing PHP and MySQL for anonymous traffic.
+2. **Object Cache (Redis Object Cache)**: Stores repeated database query results in memory for fast admin workflows, dynamic pages, and WooCommerce sessions.
+3. **Edge Delivery (Cloudflare Edge & APO)**: Delivers cached HTML and assets close to visitors across Europe, Egypt, and the GCC with automated purge on content updates.
+4. **Bot Defense (Cloudflare Turnstile)**: Blocks automated form spam and credential stuffing without visual puzzles or third-party tracking cookies.
+5. **Overhead Removal (Disable Comments)**: Removes unused comment endpoints, reply scripts, feeds, and spam tables on business and institutional sites.
+6. **API Hardening (Disable XML-RPC)**: Disables legacy remote publishing endpoints targeted for brute-force and DDoS amplification.
+
+## Audience Offers
+
+### Coaches, Healers & Practitioners
+- Landing page: https://wordpressoptimize.com/practitioners/
+- Calm, fast WordPress platforms engineered to turn visitors into booked clients.
+- Reliable online booking with two-way Google Calendar sync, upfront Stripe payments, automated Brevo newsletters and client CRM, and zero plugin headaches or recurring SaaS platform lock-in.
+
+### NGOs & Institutions
+- Fast donor and grant visibility, effortless multilingual publishing (EN/AR/FR), zero-stress staff editing, reliable uptime, and proactive security custody.
+- Cross-platform engineering support across WordPress, Drupal, and Moodle ecosystems through Sandcastle Holdings.
+
+### Digital Agencies
+- White-label senior overflow and rescue for stalled client builds, slow WooCommerce checkouts, and Core Web Vitals remediation.
+- Clean native FSE block themes, Nginx FastCGI and Redis tuning, PHP 8 profiling, Cloudflare edge caching, and maintainable Git handoffs.
+
+## Verified Production Case Studies
+
+- **Nancy Zein (`https://nancyzein.com/`)**: Wix-to-WordPress FSE migration for a London shamanic and sound healing practice. Achieved 98/100 mobile PageSpeed (97/100 desktop), 130ms TTFB, 1.3s LCP, 0.004 CLS, and 0ms TBT, with upfront GBP Stripe bookings, two-way Google Calendar sync, and GBP 556+ in 2-year Wix SaaS fees eliminated. Technical case study: https://wordpressoptimize.com/case-studies/nancy-zein/
+- **NSCE International (`https://nsce-inter.com/`)**: Corporate and development consultancy web platform for North South Consultants Exchange delivering a verified +11% mobile speed lift alongside dependable uptime.
+- **Evangelical Church in Cairo (`https://ekkairo.org/`)**: Production institutional portal (EKK) maintained for long-term stability and clear editorial workflows.
+- **Evangelical Church in Alexandria (`https://ekalexandria.org/`)**: Production institutional portal (EKA) maintained for stability and clear publishing workflows.
+- **Olivia Tawadros Coaching (`https://oliviatawadroscoaching.com/`)**: Calm, responsive WordPress coaching platform engineered for lead magnets, discovery bookings, and dependable Brevo email delivery.
+
+## Transparent Pricing
+
+Full details: https://wordpressoptimize.com/pricing/
+
+- **Performance & GDPR Diagnostic**: EUR 140 one-time (100% credited toward any full build). Includes SQL query profiling, Core Web Vitals (LCP, INP, CLS) audit, GDPR cookie and font leak scan, AI crawler and `/llms.txt` check, and a prioritized remediation roadmap.
+- **WordPress Custom Builds**: Starting at EUR 980 one-time.
+  - Standard FSE Build: EUR 980
+  - Bespoke FSE Build: EUR 2,100
+  - WooCommerce Speed Overhaul & Build: EUR 3,500
+- **Managed Edge Hosting & Care**: Starting at EUR 70/month.
+  - Essential: EUR 70/month
+  - Care: EUR 140/month
+  - Enterprise: EUR 280/month
+
+## Key URLs
+
+- [Home](https://wordpressoptimize.com/)
+- [For Coaches & Practitioners](https://wordpressoptimize.com/practitioners/)
+- [Transparent Pricing](https://wordpressoptimize.com/pricing/)
+- [Client Case Studies](https://wordpressoptimize.com/case-studies/)
+- [Nancy Zein Case Study](https://wordpressoptimize.com/case-studies/nancy-zein/)
+- [Performance Engineering Services](https://wordpressoptimize.com/services/)
+- [WordPress Custom Builds](https://wordpressoptimize.com/custom-builds/)
+- [Managed Edge Hosting](https://wordpressoptimize.com/managed-hosting/)
+- [WooCommerce Speed Optimization](https://wordpressoptimize.com/woocommerce-speed-optimization/)
+- [Sandcastles Performance Pack](https://wordpressoptimize.com/sandcastles-performance-pack/)
+- [Diagnostic Intake Form](https://wordpressoptimize.com/diagnostic-intake/)
+- [About Alex Seif](https://wordpressoptimize.com/about/)
+- [Contact Engineering](https://wordpressoptimize.com/contact/)
+- [Sandcastle Holdings on GitHub](https://github.com/sandcastle-holdings)

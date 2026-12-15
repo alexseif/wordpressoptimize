@@ -234,14 +234,14 @@ add_action('after_switch_theme', 'wpopt_create_pages_on_activation');
  */
 function wpopt_seo_meta()
 {
-	$description = 'WordPress speed optimization and high-concurrency WooCommerce performance engineering. Eliminate bloat, optimize LCP, and follow the proven pathway to 100/100 Core Web Vitals. Serving EU, Egypt, and GCC enterprises.';
+	$description = 'Fast WordPress sites that turn visitors into booked clients. Native FSE builds, Core Web Vitals optimization, and zero-cookie care for EU, Egypt, and GCC.';
 	$keywords = 'WordPress speed optimization, WooCommerce speed optimization, Core Web Vitals, improve LCP WordPress, Redis Object Cache, WordPress performance, EU, Egypt, GCC';
 
 	if (is_page('services')) {
 		$description = 'Comprehensive WordPress and WooCommerce speed services: Core Web Vitals remediation, Redis Object Cache indexing, database query tuning, and bespoke block theme engineering.';
 		$keywords = 'WordPress speed services, WooCommerce speed optimization, Redis cache WordPress, Core Web Vitals audit, database query tuning';
 	} elseif (is_page('pricing')) {
-		$description = 'Predictable, harmonized pricing for WordPress speed optimization: €120 Performance Diagnostic (100% credited), €240/mo Care Retainer, and bespoke WooCommerce overhauls.';
+		$description = 'Transparent WordPress speed pricing: €140 Diagnostic (100% credited), custom FSE builds from €980, and managed edge hosting from €70/mo for EU, EG, and GCC.';
 		$keywords = 'WordPress optimization pricing, WooCommerce speed pricing, WordPress retainer, Core Web Vitals cost, performance diagnostic';
 	} elseif (is_page('case-studies')) {
 		$description = 'Empirical WordPress and WooCommerce speed results across Medical Clinics, Coaching Businesses, High-Concurrency Stores, and Global NGO portals.';
@@ -268,10 +268,10 @@ function wpopt_seo_meta()
 		$description = 'How we achieved sub-second Core Web Vitals for an executive coaching & membership platform: -89% TTFB, zero CLS video embeds, and +41% consultation booking conversion.';
 		$keywords = 'coaching business website, coach business website speed, learndash speed optimization, membership site speed wordpress, wordpress video funnels speed';
 	} elseif (is_page('nancy-zein')) {
-		$description = 'Case study: Migrating Nancy Zein (nancyzein.com) from Wix to a self-hosted WordPress FSE sanctuary with 98/100 mobile PageSpeed, 130ms TTFB, upfront Stripe GBP booking, and £556+ Wix SaaS savings.';
+		$description = 'Nancy Zein Wix-to-WordPress FSE migration case study: 98/100 mobile PageSpeed, 130ms TTFB, 0.004 CLS, upfront Stripe GBP booking, and £556+ Wix fees saved.';
 		$keywords = 'wix to wordpress migration case study, holistic healer wordpress website, fluentbooking pro stripe wordpress, nginx fastcgi cache wordpress, nancy zein case study';
 	} elseif (is_page('practitioners')) {
-		$description = 'Key Person of Influence digital platform architecture for life coaches, holistic healers, shamans, and transformational guides across the UK, EU, and GCC. Zero-cookie sanctuary, automated discovery booking, and high-ticket positioning.';
+		$description = 'Fast, zero-cookie WordPress websites for coaches, holistic healers, and practitioners across the UK, EU, and GCC with Stripe booking and Brevo CRM built in.';
 		$keywords = 'coaching website architecture, holistic healer website, shaman website design, key person of influence practitioners, life coach website uk, holistic mentor website eu, coach website dubai gcc, calm wordpress design';
 	}
 
@@ -391,6 +391,143 @@ function wpopt_json_ld_schema()
 			'priceRange' => '€120 - €3,500+',
 		);
 		echo '<script type="application/ld+json">' . wp_json_encode($schema, JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT) . '</script>' . "\n";
+	} elseif (is_page('nancy-zein')) {
+		$page_url = get_permalink();
+		$schema = array(
+			'@context' => 'https://schema.org',
+			'@type' => 'Article',
+			'headline' => 'Nancy Zein Case Study: Wix-to-WordPress Migration & 98/100 Mobile Speed',
+			'description' => 'Technical case study documenting the migration of Nancy Zein (nancyzein.com) from Wix to a self-hosted WordPress FSE platform achieving 98/100 mobile PageSpeed, 130ms TTFB, 1.3s LCP, 0.004 CLS, upfront Stripe GBP booking, and £556+ in 2-year Wix SaaS savings.',
+			'url' => $page_url,
+			'mainEntityOfPage' => array(
+				'@type' => 'WebPage',
+				'@id' => $page_url,
+			),
+			'image' => get_template_directory_uri() . '/assets/img/case-study-nancy-zein.webp',
+			'datePublished' => get_the_date('c'),
+			'dateModified' => get_the_modified_date('c'),
+			'author' => array(
+				'@type' => 'Person',
+				'name' => 'Alex Seif',
+				'jobTitle' => 'Principal Systems Engineer & Founder',
+				'url' => home_url('/about/'),
+			),
+			'publisher' => array(
+				'@type' => 'Organization',
+				'name' => 'Sandcastle Holdings',
+				'url' => home_url('/'),
+				'logo' => array(
+					'@type' => 'ImageObject',
+					'url' => get_template_directory_uri() . '/assets/img/logo-transparent.png',
+				),
+			),
+			'about' => array(
+				'@type' => 'WebSite',
+				'name' => 'Nancy Zein Shamanic Practice & Sound Healing',
+				'url' => 'https://nancyzein.com/',
+			),
+			'keywords' => 'Wix to WordPress migration, WordPress FSE, 98/100 mobile PageSpeed, 130ms TTFB, Nginx FastCGI cache, Stripe booking, Nancy Zein',
+		);
+		echo '<script type="application/ld+json">' . wp_json_encode($schema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT) . '</script>' . "\n";
+	} elseif (is_page('pricing')) {
+		$schema = array(
+			'@context' => 'https://schema.org',
+			'@type' => 'Service',
+			'name' => 'WordPress Speed Optimization & Managed Care Pricing',
+			'description' => 'Fixed-scope WordPress performance diagnostics, native FSE custom builds, WooCommerce speed overhauls, and managed edge hosting packages for teams across the EU, Egypt, and the GCC.',
+			'url' => get_permalink(),
+			'provider' => array(
+				'@type' => 'Organization',
+				'name' => 'WordPress Optimize (Sandcastle Holdings)',
+				'url' => home_url('/'),
+			),
+			'areaServed' => array(
+				array('@type' => 'AdministrativeArea', 'name' => 'European Union'),
+				array('@type' => 'Country', 'name' => 'Egypt'),
+				array('@type' => 'AdministrativeArea', 'name' => 'Gulf Cooperation Council'),
+			),
+			'hasOfferCatalog' => array(
+				'@type' => 'OfferCatalog',
+				'name' => 'WordPress Speed Diagnostics, Custom Builds & Managed Edge Hosting',
+				'itemListElement' => array(
+					array(
+						'@type' => 'Offer',
+						'name' => 'Performance & GDPR Diagnostic',
+						'price' => '140',
+						'priceCurrency' => 'EUR',
+						'url' => home_url('/diagnostic-intake/'),
+						'description' => 'One-time technical baseline with SQL query profiling, Core Web Vitals audit, GDPR cookie leak and font scan, AI crawler and /llms.txt check, and remediation roadmap. 100% credited toward any full build.',
+					),
+					array(
+						'@type' => 'Offer',
+						'name' => 'Standard WordPress Custom Build',
+						'price' => '980',
+						'priceCurrency' => 'EUR',
+						'url' => home_url('/custom-builds/'),
+						'description' => 'Zero-bloat native WordPress FSE block theme build with True Zero-Cookie GDPR setup, 0ms local system font stack, structured JSON-LD, and /llms.txt.',
+					),
+					array(
+						'@type' => 'Offer',
+						'name' => 'Bespoke WordPress Custom Build',
+						'price' => '2100',
+						'priceCurrency' => 'EUR',
+						'url' => home_url('/custom-builds/'),
+						'description' => 'Bespoke zero-bloat native WordPress FSE block theme build engineered on the pathway to 100/100 Core Web Vitals with True Zero-Cookie GDPR setup.',
+					),
+					array(
+						'@type' => 'Offer',
+						'name' => 'WooCommerce Speed Overhaul & Build',
+						'price' => '3500',
+						'priceCurrency' => 'EUR',
+						'url' => home_url('/custom-builds/'),
+						'description' => 'High-concurrency WooCommerce speed overhaul and zero-bloat architecture for fast, reliable checkouts.',
+					),
+					array(
+						'@type' => 'Offer',
+						'name' => 'Managed Edge Hosting & Care - Essential',
+						'price' => '70',
+						'priceCurrency' => 'EUR',
+						'url' => home_url('/managed-hosting/'),
+						'priceSpecification' => array(
+							'@type' => 'UnitPriceSpecification',
+							'price' => '70',
+							'priceCurrency' => 'EUR',
+							'unitCode' => 'MON',
+						),
+						'description' => 'Dedicated NVMe environment, PHP 8.2-FPM, server-level page caching, HTTP/2, Redis Object Cache, daily off-site backups, safe staging updates, and uptime monitoring.',
+					),
+					array(
+						'@type' => 'Offer',
+						'name' => 'Managed Edge Hosting & Care - Care',
+						'price' => '140',
+						'priceCurrency' => 'EUR',
+						'url' => home_url('/managed-hosting/'),
+						'priceSpecification' => array(
+							'@type' => 'UnitPriceSpecification',
+							'price' => '140',
+							'priceCurrency' => 'EUR',
+							'unitCode' => 'MON',
+						),
+						'description' => 'Managed WordPress edge hosting with continuous performance care, Redis Object Cache, safe staging updates, and monitoring.',
+					),
+					array(
+						'@type' => 'Offer',
+						'name' => 'Managed Edge Hosting & Care - Enterprise',
+						'price' => '280',
+						'priceCurrency' => 'EUR',
+						'url' => home_url('/managed-hosting/'),
+						'priceSpecification' => array(
+							'@type' => 'UnitPriceSpecification',
+							'price' => '280',
+							'priceCurrency' => 'EUR',
+							'unitCode' => 'MON',
+						),
+						'description' => 'High-concurrency managed WordPress edge hosting and enterprise performance care with dedicated NVMe resources and monitoring.',
+					),
+				),
+			),
+		);
+		echo '<script type="application/ld+json">' . wp_json_encode($schema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT) . '</script>' . "\n";
 	}
 }
 add_action('wp_head', 'wpopt_json_ld_schema');
@@ -401,11 +538,11 @@ add_action('wp_head', 'wpopt_json_ld_schema');
 function wpopt_document_title($title)
 {
 	if (is_front_page()) {
-		return 'WordPress Speed Optimization: The Pathway to 100/100 Web Vitals | WordPress Optimize';
+		return 'WordPress Speed Optimization | WordPress Optimize';
 	} elseif (is_page('services')) {
 		return 'WordPress Speed & WooCommerce Performance Services | WordPress Optimize';
 	} elseif (is_page('pricing')) {
-		return 'Transparent Pricing: WordPress Speed & Performance Plans | WordPress Optimize';
+		return 'WordPress Speed Optimization Pricing | WordPress Optimize';
 	} elseif (is_page('managed-hosting')) {
 		return 'Managed WordPress Hosting: Edge Caching & Continuous Care | WordPress Optimize';
 	} elseif (is_page('custom-builds')) {
@@ -427,13 +564,51 @@ function wpopt_document_title($title)
 	} elseif (is_page('coaching-businesses')) {
 		return 'Case Study: High-Traffic Coaching Platform Performance | WordPress Optimize';
 	} elseif (is_page('nancy-zein')) {
-		return 'Case Study: Nancy Zein Wix-to-WordPress Migration & 98/100 Performance | WordPress Optimize';
+		return 'Nancy Zein Case Study: 98/100 Speed | WordPress Optimize';
 	} elseif (is_page('practitioners')) {
-		return 'WordPress Architecture for Coaches & Practitioners: Key Person of Influence | WordPress Optimize';
+		return 'Websites for Coaches & Practitioners | WordPress Optimize';
 	}
 	return $title;
 }
 add_filter('document_title', 'wpopt_document_title');
+
+/**
+ * Serve theme-managed /llms.txt cleanly on exact path /llms.txt
+ */
+function wpopt_serve_llms_txt()
+{
+	if (is_admin() || wp_doing_ajax() || (defined('WP_CLI') && WP_CLI)) {
+		return;
+	}
+
+	$request_uri = isset($_SERVER['REQUEST_URI']) ? wp_unslash($_SERVER['REQUEST_URI']) : '';
+	$request_path = wp_parse_url($request_uri, PHP_URL_PATH);
+
+	if ('/llms.txt' !== $request_path) {
+		return;
+	}
+
+	$llms_file = get_template_directory() . '/llms.txt';
+	if (! is_readable($llms_file)) {
+		return;
+	}
+
+	if (! defined('DONOTCACHEPAGE')) {
+		define('DONOTCACHEPAGE', true);
+	}
+
+	status_header(200);
+	header('Content-Type: text/plain; charset=utf-8');
+	header('Cache-Control: public, max-age=3600');
+	header('X-Robots-Tag: index, follow');
+
+	$method = isset($_SERVER['REQUEST_METHOD']) ? strtoupper(sanitize_text_field(wp_unslash($_SERVER['REQUEST_METHOD']))) : 'GET';
+	if ('HEAD' !== $method) {
+		readfile($llms_file);
+	}
+	exit;
+}
+add_action('parse_request', 'wpopt_serve_llms_txt', 1);
 
 /**
  * Output WCAG 2.2 AA skip-to-content link at top of body
