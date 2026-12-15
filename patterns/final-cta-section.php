@@ -14,7 +14,7 @@
 		<!-- /wp:heading -->
 		
 		<!-- wp:paragraph {"align":"center","style":{"spacing":{"margin":{"bottom":"2rem"},"typography":{"fontSize":"1.125rem"}}},"textColor":"foreground-light"} -->
-		<p class="has-text-align-center has-foreground-light-color has-text-color" style="font-size:1.125rem;margin-bottom:2rem">Begin with a free intake — we review your current situation first.</p>
+		<p class="has-text-align-center has-foreground-light-color has-text-color" style="font-size:1.125rem;margin-bottom:2rem">Begin with a free intake so we can review your current setup first.</p>
 		<!-- /wp:paragraph -->
 		
 		<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->

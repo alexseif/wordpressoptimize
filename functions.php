@@ -56,11 +56,12 @@ function wpopt_enqueue_assets()
 	}
 	
 	// Smooth scroll script (lightweight native anchor handling)
+	$smooth_scroll_file = get_template_directory() . '/assets/js/smooth-scroll.js';
 	wp_enqueue_script(
 		'wpopt-smooth-scroll',
 		get_template_directory_uri() . '/assets/js/smooth-scroll.js',
 		array(),
-		'1.0.0',
+		file_exists($smooth_scroll_file) ? (string) filemtime($smooth_scroll_file) : '1.1.0',
 		true
 	);
 
